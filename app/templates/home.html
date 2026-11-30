@@ -143,9 +143,7 @@
     var bounds = map.getBounds();
     var polygon = `[[${bounds.getSouthWest().lng},${bounds.getSouthWest().lat}],[${bounds.getNorthEast().lng},${bounds.getSouthWest().lat}],[${bounds.getNorthEast().lng},${bounds.getNorthEast().lat}],[${bounds.getSouthWest().lng},${bounds.getNorthEast().lat}],[${bounds.getSouthWest().lng},${bounds.getSouthWest().lat}]]`;
 
-    fetch(
-      `http://localhost:5000/api/polygon?polygon=${polygon}&filter=${filter.join(",")}`,
-    )
+    fetch(`/api/polygon?polygon=${polygon}&filter=${filter.join(",")}`)
       .then((res) => res.json())
       .then((json) => {
         containerGroup.clearLayers();

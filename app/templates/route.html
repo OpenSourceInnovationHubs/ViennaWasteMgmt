@@ -125,7 +125,7 @@
     storedWasteKind.disabled = true;
 
     fetch(
-      `http://localhost:5000/api/district?postalcode=${districts.value}&fillinglevel=${fillingLevel.value}&storedWasteKind=${storedWasteKind.value}`,
+      `/api/district?postalcode=${districts.value}&fillinglevel=${fillingLevel.value}&storedWasteKind=${storedWasteKind.value}`,
     )
       .then((res) => res.json())
       .then((json) => {
